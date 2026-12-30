@@ -1,0 +1,4 @@
+LIBRARY SFASEA
+EXPORTS
+     _init__sfasea @1
+     __DebuggerHookData @2
